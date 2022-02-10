@@ -1,1 +1,8 @@
-Welcome to the CAPTTool wiki!
+# CAPT TOOL
+
+## Coming Soon:
+* Setup
+* First time use
+* Using the tool
+* Resetting all data
+* Report Errors
