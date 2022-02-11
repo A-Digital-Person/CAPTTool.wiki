@@ -1,6 +1,6 @@
 # Setup CAPT
-To use the CAPT tool you will need to [download the latest file](https://github.com/A-Digital-Person/CAPTTool/releases).
-<a href="https://github.com/A-Digital-Person/CAPTTool/releases" target="_blank">external link</a>
+To use the CAPT tool you will need to <a href="https://github.com/A-Digital-Person/CAPTTool/releases" target="_blank">download the latest file</a>.
+
 
 Download CAPTv\#.\#.\#.exe
 
