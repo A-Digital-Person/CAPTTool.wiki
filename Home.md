@@ -1,8 +1,4 @@
 # CAPT TOOL
-
-## Coming Soon:
-* Setup
-* First time use
-* Using the tool
-* Resetting all data
-* Report Errors
+* [Setup](https://github.com/A-Digital-Person/CAPTTool/wiki/Setup)
+* Coming Soon: Using the tool
+* Coming Soon: Resetting all data
