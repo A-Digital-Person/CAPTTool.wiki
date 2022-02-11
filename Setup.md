@@ -1,9 +1,10 @@
 # Setup CAPT
 To use the CAPT tool you will need to [download the latest file](https://github.com/A-Digital-Person/CAPTTool/releases).
+<a href="https://github.com/A-Digital-Person/CAPTTool/releases" target="_blank">external link</a>
 
-Then download CAPTv\#.\#.\#.exe
+Download CAPTv\#.\#.\#.exe
 
-![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/download.png){:target="_blank"}
+![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/download.png)
 
 The program will work in the directory you use it in. It is recommended to move it out of your downloads to a different location in a separate folder if you plan to use this long term.
 
