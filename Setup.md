@@ -10,3 +10,4 @@ The program will work in the directory you use it in. It is recommended to move 
 
 Once the file is in the directory/folder you want it then the program can be run.
 
+[Using The Tool >>>](https://github.com/A-Digital-Person/CAPTTool/wiki/Using-The-Tool)
