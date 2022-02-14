@@ -14,7 +14,7 @@ If everything works fine you will see the welcome window. Here you will need to 
 
 The easiest way to set the dot tracking colors is to isolate the CTRL frame by disabling the mask on the other color CTRL frames.
 
-![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Mask.png)
+![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/trackbarsmenu.png)
 
 The mask settings are 0 for off and 1 for on.
 
