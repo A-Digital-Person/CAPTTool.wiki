@@ -6,7 +6,7 @@ Check if your camera is plugged in all the way. If it is and the program is not 
 
 ![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Error.png)
 
-If everything works fine you will see the welcome window. Here you will need to input the target angles for both the lower limit and higher limit. This number must be an integer. If you have used the tool before then you can just click \'Use Last Session\' to load in the numbers from the last session. (If this does not work you may need to reset all data.)
+If everything works fine you will see the welcome window. Here you will need to input the target angles for both the lower limit and higher limit. This number must be an integer. If you have used the tool before then you can just click \'Use Last Session\' to load in the numbers from the last session. (If this does not work you may need to [reset all data](https://github.com/A-Digital-Person/CAPTTool/wiki/Resetting-Everything!).)
 
 ![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Start.png)
 
