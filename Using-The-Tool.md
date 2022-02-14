@@ -20,6 +20,8 @@ The mask settings are 0 for off and 1 for on.
 
 The colors are set with HSV colors. The H values are from 0-180 and the S and V values are from 0-255. Each color needs to be different and works best if red is avoided. This may take some time to get the correct colors for each dot.
 
+You can [paste this into persistent.yml](https://a-digital-person.github.io/CAPTTool/persistent.yml) as example colors. Close the program before you do this!
+
 ## Other options
 The other options menu is used to set things like the limits, blackout background, text color (in rgb), and scales.
 
