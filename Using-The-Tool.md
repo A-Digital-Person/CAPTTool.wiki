@@ -6,7 +6,7 @@ Check if your camera is plugged in all the way. If it is and the program is not 
 
 ![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Error.png)
 
-If everything works fine you will see the welcome window. Here you will need to input the target angles for both the lower limit and higher limit. This number must be an integer. If you have used the tool before then you can just click \'Use Last Session\' to load in the numbers from the last session. (If this does not work you may need to [reset all data](https://github.com/A-Digital-Person/CAPTTool/wiki/Resetting-Everything!).)
+If everything works fine you will see the welcome window. Here you will need to input the target angles for both the lower limit and higher limit. This number must be an integer. If you have used the tool before then you can just click _Use Last Session_ to load in the numbers from the last session. (If this does not work you may need to [reset all data](https://github.com/A-Digital-Person/CAPTTool/wiki/Resetting-Everything!).)
 
 ![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Start.png)
 
@@ -43,6 +43,6 @@ The timer shows how long you have run the program. The timer can be reset by pre
 
 ## Stopping the program!
 
-When you are done using the program you will need to press the \'Esc\' key to stop and close all windows. This will also save the angle data to the data folder and a log to the logs folder. The angle data file is saved once a second and timestamped.
+When you are done using the program you will need to press the _Esc_ key to stop and close all windows. This will also save the angle data to the data folder and a log to the logs folder. The angle data file is saved once a second and timestamped.
 
 The next time the program is ran it will use the data from the last session for the colors so you will not need to set all of them unless you change your colors.
