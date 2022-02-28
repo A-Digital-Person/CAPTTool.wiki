@@ -4,7 +4,7 @@ After running the program, one of two different windows will appear. The first w
 
 Check that your camera is plugged in correctly. Click the _Try again_ button when the webcam is fixed. If the program continues to show the warning screen, your webcam may not be supported. Also, try changing ports. 
 
-![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Error.png)
+![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Error2.png)
 
 When the welcome window is reached, input the minimum and maximum target angles in the corresponding text boxes. This number must be an integer from 0-90. If you have used the tool before then you can just click _Use Last Session_ to load in the numbers from the last session. (If this does not work you may need to [reset all data](https://github.com/A-Digital-Person/CAPTTool/wiki/Resetting-Everything!).)
 
