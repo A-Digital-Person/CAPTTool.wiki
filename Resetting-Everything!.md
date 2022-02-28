@@ -1,14 +1,14 @@
-# Resetting Everything!
-Warning this is irreversible!
+# Resetting Everything
+WARNING: This is irreversible.
 
-If you would like to reset all data you can by opening the program and clicking the \'Reset All Data\' button.
+If you would like to reset all data, open the program and click the _Reset All Data_ button.
 
 ![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Start.png)
 
-After clicking a window will open asking you if you really want to do this.
+After clicking, the program will ask you to confirm your decision.
 
 ![](http://skinshop.chickengames.ddnsfree.com/DigitalMusic%235892/uploads/Reset.png)
 
-Clicking yes will remove the persistent data for trackbars and all log files. It will leave any data files in the data folder sense it does not affect how the program works.
+Clicking yes will remove all data for trackbars and log files. It will leave data files in the data folder, as this data does not affect the program.
 
-The program will restart on its own with everything reset.
+The program will restart when everything is reset.
